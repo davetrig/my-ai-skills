@@ -1,0 +1,7 @@
+interface:
+  display_name: "Davetrig Copilot Review Loop"
+  short_description: "Loop Copilot review, fixes, and replies on a draft PR"
+  default_prompt: "Use $davetrig-copilot-review-loop to run the Copilot review cycle on this draft PR."
+
+policy:
+  allow_implicit_invocation: true
